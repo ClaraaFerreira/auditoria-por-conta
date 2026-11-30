@@ -1,0 +1,5 @@
+AUDITORIA POR CONTA - versão simples para o Lovable
+Coloque a pasta "auditoria" dentro de "public" no projeto Lovable (substituindo os arquivos existentes).
+Endereço: https://fb-auditoria-por-conta.lovable.app/auditoria/index.html
+Telas: "Contas e programas" (o que olhar em cada conta) e "Gerar relatório" (auditoria automática com PDF e Excel).
+Os dados ficam salvos apenas no navegador de quem usa.
